@@ -1,1 +1,1 @@
-Xtreme MC Studios. All rights reserved.
+Made by Xtreme MC Studios 2025.
